@@ -1,0 +1,6 @@
+{
+  "name": "NaviGen 3D",
+  "description": "An AI-powered indoor map generator that creates 3D layouts from text descriptions and provides navigation paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
